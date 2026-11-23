@@ -9,7 +9,8 @@ const reviews = defineCollection({
   schema: z.object({
     author: z.string().min(1),
     rating: z.number().int().min(1).max(5),
-    title: z.string().min(1),
+    /** Review title, copied exactly. Optional: Italian reviews on Trustpilot often have none. */
+    title: z.string().min(1).optional(),
     text: z.string().min(1),
     /** Day the review was published on Trustpilot, as YYYY-MM-DD. */
     date: z.coerce.date(),

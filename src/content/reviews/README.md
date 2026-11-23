@@ -12,7 +12,7 @@ The schema is in [`src/content.config.ts`](../../content.config.ts); the build f
    |---|---|---|
    | `author` | yes | Name as shown on Trustpilot |
    | `rating` | yes | Whole number, 1 to 5 |
-   | `title` | yes | Review title, copied exactly |
+   | `title` | no | Review title, copied exactly. Leave it out when the Trustpilot review has none |
    | `text` | yes | Review text, copied exactly. Never edit, fix or translate it |
    | `date` | yes | Publication date, `YYYY-MM-DD` |
    | `url` | yes | Link to the review itself (open it from your Trustpilot profile), must be on `trustpilot.com` |
